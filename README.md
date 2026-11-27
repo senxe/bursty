@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.png" width="128" alt="Bursty icon"></p>
+
 # Bursty
 
 **An old iPhone as a locked, raw-data light meter that a computer, or an AI agent, drives.**
