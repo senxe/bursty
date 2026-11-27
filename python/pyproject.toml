@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bursty"
+version = "0.1.0"
+description = "Drive the Bursty iPhone app: a locked, raw-data light meter for lab automation and AI agents."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+authors = [{ name = "Senxe" }]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+bursty-check = "bursty.check:main"
+bursty-auto-exposure = "bursty.auto_exposure:main"
+
+[project.urls]
+Homepage = "https://senxe.co"
+Source = "https://github.com/senxe/bursty"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
